@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -26,15 +25,17 @@
             <li><a href="activities.html">Activities</a></li>
             <li><a href="cliff.html">Cliffs</a></li>
             <li><a href="contact.html">Contact</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
           </ul>
         </nav>
       </div>
     </header>
-      <!-- Digital Clock Section -->
-      <section id="timeofday">
-        <span>Your Current Local Time: </span>
-        <span id="clock"></span>
-      </section>
+
+    <!-- Digital Clock Section -->
+    <section id="timeofday">
+      <span>Your Current Local Time: </span>
+      <span id="clock"></span>
+    </section>
 
     <!-- ===== MAIN CONTENT ===== -->
     <main id="content">
@@ -66,14 +67,7 @@
       <!-- ===== PARTNERS SECTION ===== -->
       <section aria-labelledby="partners-heading">
         <h2 id="partners-heading">Our Partners</h2>
-        <ul id="partners">
-          <!-- <li class="partner"><img src="images/partners/partner-bustour.png" alt="Partner Bus Tours"></li>
-          <li class="partner"><img src="images/partners/partner-cabinrental.png" alt="Partner Cabin Rental"></li>
-          <li class="partner"><img src="images/partners/partner-campingadv.png" alt="Partner Camping Adventure"></li>
-          <li class="partner"><img src="images/partners/partner-collegetours.png" alt="Partner College Tours"></li>
-          <li class="partner"><img src="images/partners/partner-rentalbike.png" alt="Partner Bike Rentals"></li>
-          <li class="partner"><img src="images/partners/partner-tourgroup.png" alt="Partner Tour Group"></li> -->
-        </ul>
+        <ul id="partners"></ul>
       </section>
     </main>
 
@@ -95,74 +89,9 @@
       </div>
     </footer>
   </div>
-  <!-- JavaScript -->
-<!-- JavaScript Codes -->
-<script>
-//Create a time data function
-function currentTime() {
-  //Declare variables
-  var d = new Date();         //Get current date
-  var hr = d.getHours();      //Get current hours
-  var min = d.getMinutes();   //Get current minutes
-  var sec = d.getSeconds();   //Get current seconds
-  var ampm;                   //Declare empty variable to store AM or PM
 
-  //Add 0 to single digits for seconds
-  if (sec < 10) {
-    sec = "0" + sec;
-  }
-  //Add 0 to single digits for minutes
-  if (min < 10) {
-    min = "0" + min;
-  }
-
-  //Determine AM or PM string
-  if (hr == 12) {
-    ampm = "PM";   //Set to PM
-  } else if (hr > 12) {
-    hr -= 12;      //Deduct 12 from hours greater than 12 (military time)
-    ampm = "PM";   //Set to PM
-  } else {
-    ampm = "AM";   //Set to AM
-  }
-
-  //Assemble time format to display
-  var time = hr + ":" + min + ":" + sec + " " + ampm;
-
-  //Display current local time on HTML element
-  document.getElementById("clock").innerText = time; 
-
-  //Run time data function every 1 second
-  setInterval(currentTime, 1000);
-}
-
-//Initial run of time data function
-currentTime();
-// Partner image data
-const partners = [
-  { src: "images/partners/partner-bustour.png", alt: "Partner Bus Tours" },
-  { src: "images/partners/partner-cabinrental.png", alt: "Partner Cabin Rental" },
-  { src: "images/partners/partner-campingadv.png", alt: "Partner Camping Adventure" },
-  { src: "images/partners/partner-collegetours.png", alt: "Partner College Tours" },
-  { src: "images/partners/partner-rentalbike.png", alt: "Partner Bike Rentals" },
-  { src: "images/partners/partner-tourgroup.png", alt: "Partner Tour Group" }
-];
-
-// Get UL element
-const partnersList = document.getElementById("partners");
-
-// Build list dynamically
-partners.forEach(p => {
-  const li = document.createElement("li");
-  li.className = "partner";
-  const img = document.createElement("img");
-  img.src = p.src;
-  img.alt = p.alt;
-  li.appendChild(img);
-  partnersList.appendChild(li);
-});
-</script>
-
-
+  <!-- External JavaScript -->
+  <script src="js/digclock.js"></script>
+  <script src="js/site_scripts.js"></script>
 </body>
 </html>

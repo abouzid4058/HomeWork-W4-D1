@@ -3,9 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <title>Gallery - Great Cliffs</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="style.css">
 </head>
-<body id="gallery">
+<body id="gallery-page">
   <div class="container">
     <!-- ===== HEADER ===== -->
     <header>
@@ -25,12 +26,32 @@
       </div>
     </header>
 
+    <!-- ===== MAIN CONTENT ===== -->
     <main id="content">
       <h2>Photo Gallery</h2>
-      <ul id="gallery"></ul>
+      <ul id="gallery-list"></ul>
     </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+      <div id="nondisclaimer">
+        <div class="copy">&copy; 2020 :: GreatCliffs.com</div>
+        <div class="social">
+          <a href="#" class="fa fa-facebook" aria-label="Facebook"></a>
+          <a href="#" class="fa fa-instagram" aria-label="Instagram"></a>
+          <a href="#" class="fa fa-twitter" aria-label="Twitter"></a>
+        </div>
+      </div>
+      <div id="disclaimer">
+        <p>
+          This website is designed and created solely for educational purposes only at Westcliff University.
+          All contents are not intended for any commercial gain or use.
+        </p>
+      </div>
+    </footer>
   </div>
 
-  <script src="gallery.js"></script>
+  <!-- External JS -->
+  <script src="js/gallery.js"></script>
 </body>
 </html>

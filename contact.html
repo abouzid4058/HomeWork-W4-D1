@@ -23,7 +23,8 @@
           <li><a href="index.html">Home</a></li>
           <li><a href="activities.html">Activities</a></li>
           <li class="active"><a href="contact.html" aria-current="page">Contact</a></li>
-           <li><a href="cliff.html">Cliff</a></li>
+          <li><a href="cliff.html">Cliff</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
         </ul>
       </nav>
     </div>
@@ -84,8 +85,15 @@
           <label for="referral">How did you hear about us?</label>
           <textarea id="referral" name="referral" rows="4" cols="40" placeholder="Tell us here..."></textarea>
 
+          <!-- Random Code Entry -->
+          <label for="codeentered">Enter Code:</label>
+          <input type="text" id="codeentered" maxlength="8">
+
+          <label for="codes">Code:</label>
+          <span id="codes"></span>
+
           <!-- Submit Button -->
-          <button type="submit">Send</button>
+          <button type="submit" id="submit">Send</button>
         </fieldset>
       </form>
     </section>
@@ -93,14 +101,7 @@
     <!-- Partner Logos -->
     <section>
       <h2>Our Partners</h2>
-      <ul id="partners">
-        <!-- <li class="partner"><img src="images/partners/partner-bustour.png" alt="Partner Bus Tours"></li>
-        <li class="partner"><img src="images/partners/partner-cabinrental.png" alt="Partner Cabin Rental"></li>
-        <li class="partner"><img src="images/partners/partner-campingadv.png" alt="Partner Camping Adventure"></li>
-        <li class="partner"><img src="images/partners/partner-collegetours.png" alt="Partner College Tours"></li>
-        <li class="partner"><img src="images/partners/partner-rentalbike.png" alt="Partner Bike Rentals"></li>
-        <li class="partner"><img src="images/partners/partner-tourgroup.png" alt="Partner Tour Group"></li> -->
-      </ul>
+      <ul id="partners"></ul>
     </section>
   </main>
 
@@ -121,31 +122,9 @@
       </p>
     </div>
   </footer>
-  <script>
-// Partner image data
-const partners = [
-  { src: "images/partners/partner-bustour.png", alt: "Partner Bus Tours" },
-  { src: "images/partners/partner-cabinrental.png", alt: "Partner Cabin Rental" },
-  { src: "images/partners/partner-campingadv.png", alt: "Partner Camping Adventure" },
-  { src: "images/partners/partner-collegetours.png", alt: "Partner College Tours" },
-  { src: "images/partners/partner-rentalbike.png", alt: "Partner Bike Rentals" },
-  { src: "images/partners/partner-tourgroup.png", alt: "Partner Tour Group" }
-];
 
-// Get UL element
-const partnersList = document.getElementById("partners");
-
-// Build list dynamically
-partners.forEach(p => {
-  const li = document.createElement("li");
-  li.className = "partner";
-  const img = document.createElement("img");
-  img.src = p.src;
-  img.alt = p.alt;
-  li.appendChild(img);
-  partnersList.appendChild(li);
-});
-</script>
-
+  <!-- External JS files -->
+  <script src="js/site_scripts.js"></script>
+  <script src="js/randomcodes.js"></script>
 </body>
 </html>
